@@ -16,6 +16,8 @@
 |:-:|:-:|
 | ![Parts all in one colour](src/bodypaint/docs/img/before.png) | ![The same parts, each in its own colour](src/bodypaint/docs/img/after.png) |
 
+![](src/bodypaint/docs/img/random_keyboard.png)
+
 BodyPaint is a plugin for the CAD app [SolidCraft](https://github.com/tangency-labs/solidcraft)
 (0.69.0 or newer).
 
