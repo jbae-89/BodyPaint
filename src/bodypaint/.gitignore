@@ -1,5 +1,6 @@
 target/
 bodypaint.zip
+THIRD-PARTY-LICENSES.txt
 bodypaint/bodypaint.wasm
 # test runs: designs, renders and logs (docs/img is the only place pictures are kept)
 *.sc

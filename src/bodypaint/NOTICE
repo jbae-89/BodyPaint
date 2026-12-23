@@ -17,6 +17,7 @@ bodypaint-src/wit/plugin.wit is SolidCraft's plugin interface
 (https://github.com/tangency-labs/solidcraft), MIT OR Apache-2.0.
 
 Software dependencies are listed in bodypaint-src/Cargo.lock, each under its own licence.
+The licences of those compiled into the plugin are in THIRD-PARTY-LICENSES.txt in its zip.
 
 Other names
 

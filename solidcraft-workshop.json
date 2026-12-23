@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "bodypaint",
+  "name": "BodyPaint",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.69.0",
+  "summary": "Gives each selected body its own random colour to tell parts apart, and puts the original looks back.",
+  "description": "README.md",
+  "category": "productivity",
+  "tags": ["color", "colour", "appearance", "bodies", "random"],
+  "permissions": ["commands:selection", "commands:appearance", "commands:storage"],
+  "files": [
+    { "asset": "bodypaint-0.1.0.zip", "role": "package" },
+    { "path": "src/bodypaint/docs/img/after.png", "role": "image" },
+    { "path": "src/bodypaint/docs/img/before.png", "role": "image" }
+  ]
+}

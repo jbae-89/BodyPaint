@@ -28,6 +28,9 @@ if grep -aqF "$HOME" bodypaint/bodypaint.wasm; then echo "bodypaint.wasm names y
 echo "== package"
 rm -f bodypaint.zip
 (cd bodypaint && zip -qr ../bodypaint.zip plugin.json bodypaint.wasm icons)
+# the licences go with it: BodyPaint's own, and those of the crates compiled into the component
+python3 tools/licenses.py THIRD-PARTY-LICENSES.txt
+zip -qj bodypaint.zip NOTICE LICENSE-MIT LICENSE-APACHE LICENSE-BRAND THIRD-PARTY-LICENSES.txt
 ls -l bodypaint.zip
 
 if [ "${1:-}" = "--test" ]; then
