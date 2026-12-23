@@ -1,0 +1,25 @@
+BodyPaint
+Copyright (c) 2026 the owner of the BodyPaint repository (https://github.com/jbae-89/BodyPaint).
+Licensed under the MIT License or the Apache License, Version 2.0, at your option
+(LICENSE-MIT, LICENSE-APACHE).
+
+Name and icon
+
+The BodyPaint name and icon are not under MIT OR Apache-2.0: they are under the BodyPaint Brand
+Licence (LICENSE-BRAND). They may be used, changed and contributed to as part of BodyPaint, and
+the name may be used to refer to BodyPaint; using them in anything else, or for a fork
+distributed to others, needs the maintainer's written permission. All code, the other interface
+icons, the documentation and the screenshots are under MIT OR Apache-2.0.
+
+Third-party material
+
+src/bodypaint/bodypaint-src/wit/plugin.wit is SolidCraft's plugin interface
+(https://github.com/tangency-labs/solidcraft), MIT OR Apache-2.0.
+
+Software dependencies are listed in src/bodypaint/bodypaint-src/Cargo.lock, each under its own licence.
+
+Other names
+
+BodyPaint is an independent project and is not affiliated with, sponsored by or endorsed by
+SolidCraft. Other product names are trademarks of their respective owners. They appear only to
+describe compatibility.

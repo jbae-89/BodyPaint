@@ -1,0 +1,30 @@
+[package]
+name = "bodypaint"
+version = "0.1.0"
+edition = "2021"
+description = "BodyPaint: a random colour for every selected body in SolidCraft, and back"
+license = "MIT OR Apache-2.0"
+
+# A crate of its own, not part of any workspace around it.
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+# Compile the WebAssembly glue on any target, to check it without the wasm32 standard library.
+check-wit = ["dep:wit-bindgen"]
+
+[dependencies]
+serde_json = "1"
+# Only the WebAssembly glue (src/wasm.rs) uses it: always on wasm32, natively only for check-wit.
+wit-bindgen = { version = "0.63", optional = true }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wit-bindgen = "0.63"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+codegen-units = 1

@@ -1,0 +1,61 @@
+BodyPaint Brand Licence
+
+Copyright (c) 2026 the owner of the BodyPaint repository (https://github.com/jbae-89/BodyPaint).
+
+BodyPaint's code is open source under the MIT License or the Apache License 2.0, at your option
+(LICENSE-MIT, LICENSE-APACHE). This licence covers something different: BodyPaint's name and its
+icon. Its SPDX identifier in this repository is LicenseRef-BodyPaint-Brand.
+
+"The maintainer" in this licence means the owner of the GitHub account jbae-89, which owns
+the BodyPaint repository at https://github.com/jbae-89/BodyPaint, or anyone the maintainer
+transfers the BodyPaint name and icon to in writing. The maintainer owns the Brand Material and
+grants the permissions below.
+
+1. What this licence covers ("the Brand Material")
+
+   a. The BodyPaint name.
+   b. The BodyPaint icon: `src/bodypaint/bodypaint/icons/bodypaint.svg`, and the same design however it is
+      reproduced (including where `src/bodypaint/tools/gen_icons.py` draws it, and at any size or colour).
+
+   Everything else is not Brand Material: the code (including the code in `src/bodypaint/tools/gen_icons.py`
+   that draws the icons), the other interface icons (`randomize` and
+   `remove`), the documentation and the screenshots are under MIT OR Apache-2.0 like the rest of
+   BodyPaint. Third-party material keeps its own licence (see NOTICE).
+
+   The MIT and Apache licences grant no right to use the BodyPaint name or icon as a mark
+   (Apache License 2.0, section 6), whatever form they are reproduced in.
+
+2. What you may do without asking
+
+   a. Read, build, run and modify the Brand Material as part of BodyPaint itself, including your
+      own builds and forks of BodyPaint used for development, testing, learning or contributing
+      back.
+   b. Contribute changes to the Brand Material through the BodyPaint repository.
+   c. Show BodyPaint, with its name and icon, in reviews, tutorials, articles, videos and
+      teaching, and use the name to refer to BodyPaint.
+   d. Say that a design or picture was coloured with BodyPaint.
+
+3. What needs the maintainer's written permission first
+
+   a. Distributing the Brand Material, or a modified version of it, other than as part of
+      BodyPaint.
+   b. Distributing a fork or modified build of BodyPaint to others under the BodyPaint name or
+      icon. A fork distributed to others needs its own name and icon.
+   c. Using the BodyPaint name or icon to name, promote or endorse anything else, including
+      products, plugins and services.
+
+   To ask, open an issue at https://github.com/jbae-89/BodyPaint. Permission is given in writing
+   and may come with conditions.
+
+4. Contributions
+
+   By contributing to the Brand Material you agree that the maintainer may license your
+   contribution under this licence, and under the MIT License or the Apache License 2.0, at
+   their choice.
+
+5. No warranty
+
+   The Brand Material is provided "as is", without warranty of any kind, express or implied,
+   including the warranties of merchantability, fitness for a particular purpose and
+   non-infringement. In no event shall the maintainer or contributors be liable for any claim,
+   damages or other liability arising from the Brand Material or its use.

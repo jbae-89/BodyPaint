@@ -1,0 +1,10 @@
+target/
+bodypaint.zip
+bodypaint/bodypaint.wasm
+# test runs: designs, renders and logs (docs/img is the only place pictures are kept)
+*.sc
+*.png
+!docs/img/**/*.png
+*.log
+/scratch/
+__pycache__/

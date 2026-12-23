@@ -1,0 +1,43 @@
+{
+  "id": "bodypaint",
+  "name": "BodyPaint",
+  "version": "0.1.0",
+  "description": "Gives each selected body its own random colour to tell parts apart, and puts the original looks back.",
+  "min_host_version": "0.69.0",
+  "capabilities": ["commands@0.2", "storage@0.1", "design@0.1"],
+  "runtime": {
+    "module": "bodypaint.wasm",
+    "data_format": 1,
+    "commands": ["selection.get", "appearance.list", "appearance.assign", "storage.get", "storage.patch"],
+    "entries": [
+      {
+        "name": "randomize",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Randomize",
+          "description": "Give every selected body its own random colour.",
+          "properties": {},
+          "x-solidcraft-dialog": false,
+          "x-solidcraft-icon": "icons/randomize.svg"
+        }
+      },
+      {
+        "name": "remove",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Remove",
+          "description": "Put back the look every selected body had before Randomize.",
+          "properties": {},
+          "x-solidcraft-dialog": false,
+          "x-solidcraft-icon": "icons/remove.svg"
+        }
+      }
+    ],
+    "ribbon_groups": [
+      {"label": "BodyPaint", "icon": "icons/bodypaint.svg", "entries": ["randomize", "remove"]}
+    ],
+    "limits": {"fuel": 20000000000, "memory_mib": 64, "deadline_ms": 15000, "host_calls": 256}
+  }
+}

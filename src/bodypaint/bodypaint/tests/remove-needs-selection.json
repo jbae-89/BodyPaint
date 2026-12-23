@@ -1,0 +1,7 @@
+{
+  "entry": "remove",
+  "expect": {
+    "error": "invalid_input",
+    "message": "select one or more bodies first"
+  }
+}
